@@ -5,10 +5,11 @@ from telegram import Update
 from telegram.ext import Application, CommandHandler, MessageHandler, filters, ContextTypes
 import pymongo
 from pymongo import MongoClient
+from config.py import ADMIN_ID, BOT_TOKEN
 
 # ================= TELEGRAM CONFIG =================
-BOT_TOKEN = "8505242838:AAFg3uccI_kGhPgBMJ0HHORe6sjareu5dWw"
-ADMIN_IDS = [8351105803,8218684642]
+
+
 # ==================================================
 
 # ================= DATABASE CONFIG =================
