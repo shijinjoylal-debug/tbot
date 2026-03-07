@@ -8,7 +8,7 @@ from pymongo import MongoClient
 
 # ================= TELEGRAM CONFIG =================
 BOT_TOKEN = "8505242838:AAFg3uccI_kGhPgBMJ0HHORe6sjareu5dWw"
-ADMIN_IDS = [8351105803]
+ADMIN_IDS = [8351105803,8218684642]
 # ==================================================
 
 # ================= DATABASE CONFIG =================
