@@ -1,3 +1,5 @@
+import os
+from dotenv import load_dotenv
 import ccxt
 import pandas as pd
 import ta
@@ -5,9 +7,16 @@ from telegram import Update
 from telegram.ext import Application, CommandHandler, MessageHandler, filters, ContextTypes
 import pymongo
 from pymongo import MongoClient
-from config.py import ADMIN_ID, BOT_TOKEN
+
+# Load environment variables
+load_dotenv()
 
 # ================= TELEGRAM CONFIG =================
+BOT_TOKEN = os.getenv("BOT_TOKEN")
+ADMIN_ID_RAW = os.getenv("ADMIN_ID")
+ADMIN_ID = int(ADMIN_ID_RAW) if ADMIN_ID_RAW else None
+ADMIN_IDS = [ADMIN_ID] if ADMIN_ID else []
+# ==================================================
 
 
 # ==================================================
